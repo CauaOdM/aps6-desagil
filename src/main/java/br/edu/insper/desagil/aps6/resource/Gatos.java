@@ -11,7 +11,7 @@ public class Gatos extends RestResource {
 
     public Gatos() {
         super("/gatos");
-        dao = new Dao<Gato>(Gato.class);
+        dao = Dao.of(Gato.class);
     }
 
     public Gato get(String key) {

@@ -5,6 +5,8 @@ import br.pro.hashi.sdx.dao.Dao;
 import br.pro.hashi.sdx.rest.server.RestResource;
 import br.pro.hashi.sdx.rest.server.annotation.Body;
 
+import java.util.List;
+
 public class Gatos extends RestResource {
 
     private final Dao<Gato> dao;
@@ -40,5 +42,9 @@ public class Gatos extends RestResource {
         }
 
         dao.delete(id);
+    }
+
+    public List<Gato> get() {
+        return dao.collect().retrieve();
     }
 }

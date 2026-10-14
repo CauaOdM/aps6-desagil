@@ -31,4 +31,14 @@ public class Gatos extends RestResource {
     public void put(@Body Gato gato){
         dao.update(gato);
     }
+
+    public void delete(String id) {
+        Gato gato = dao.retrieve(id);
+
+        if (gato == null) {
+            throw error(404, "Gato não encontrado!");
+        }
+
+        dao.delete(id);
+    }
 }

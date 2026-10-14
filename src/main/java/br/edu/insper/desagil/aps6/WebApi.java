@@ -5,6 +5,7 @@ package br.edu.insper.desagil.aps6;
 
 import br.pro.hashi.sdx.dao.DaoClient;
 import br.pro.hashi.sdx.rest.jackson.server.JacksonRestServerBuilder;
+import br.pro.hashi.sdx.rest.server.RestServer;
 
 public class WebApi {
     void main() {

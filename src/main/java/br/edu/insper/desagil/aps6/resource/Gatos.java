@@ -27,4 +27,8 @@ public class Gatos extends RestResource {
     public void post(@Body Gato gato) {
         dao.create(gato);
     }
+
+    public void put(@Body Gato gato){
+        dao.update(gato);
+    }
 }
